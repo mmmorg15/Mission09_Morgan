@@ -1,8 +1,15 @@
 
+
+// Merrick Morgan
+// Section 1
+// team 9 
+
+
 import './App.css'
 import teamsdata from "./CollegeBasketballTeams.json"
 import Heading from './Header'
 
+// I wanted to try importing and exporting. My header function is on the Header.txt file. 
 
 const teams: TeamProps[] = teamsdata.teams;
 type TeamProps = {
@@ -19,6 +26,7 @@ type TeamProps = {
   longitude: number;
 }
 
+// Team component that takes in the team information and displays it in a card format.
 function Team(
   {school, name, city, state}:TeamProps) {
   return (
@@ -32,6 +40,7 @@ function Team(
   )
 }
 
+// TeamList component that maps through the teams and displays them using the Team component.
 function TeamList() {
 
   return (
@@ -44,6 +53,8 @@ function TeamList() {
   )
 }
 
+
+// App component that renders the Heading and TeamList components.
 function App() {
   
 
